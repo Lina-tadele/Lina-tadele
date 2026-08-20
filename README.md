@@ -1,5 +1,5 @@
 
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Lina tadele 👋
 
 🎓 **Software Engineering Aspirant & Student Developer**  
 💡 Passionate about building applied, local-problem-solving software, offline-first web systems, and creative computing.
